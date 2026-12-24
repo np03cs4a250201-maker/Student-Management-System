@@ -11,6 +11,7 @@ public class StudentManagement {
 			addStudent("Ankit");
 			addStudent("Prakriti");
 			displayInfo();
+			searchStudent("Ankit");
 	}
 	public static void addStudent(String name) {
 		students.add(name);
